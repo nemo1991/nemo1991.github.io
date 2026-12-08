@@ -1,6 +1,10 @@
 ---
-layout: page
 title: 沈海高速吉坑隧道"12·5"车辆起火事故情况梳理
+date: 2026-12-08 09:00:00 +0800
+categories: [daily]
+tags: [traffic-safety, tunnel-fire, accident, jikeng]
+toc: true
+author: hanpy
 permalink: /jikeng-report/
 ---
 
@@ -9,6 +13,8 @@ permalink: /jikeng-report/
 > 信息口径：本文事实均来自公开权威报道。文中将**官方通报/官方消息**与**媒体调查报道**分别标注，凡未经官方定性的内容均以"据媒体报道"说明，避免将调查推测混同为事故结论。事故原因最终以官方调查组结论为准。
 
 ---
+
+<!--more-->
 
 ## 一、事故概况
 

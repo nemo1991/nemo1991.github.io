@@ -1,6 +1,10 @@
 ---
-layout: page
 title: 沈海高速吉坑隧道"12·5"事故延伸分析
+date: 2026-12-08 09:00:00 +0800
+categories: [daily]
+tags: [traffic-safety, tunnel-fire, accident, jikeng, analysis]
+toc: true
+author: hanpy
 permalink: /jikeng-analysis/
 ---
 
@@ -9,6 +13,8 @@ permalink: /jikeng-analysis/
 > 文本性质：本文为**延伸分析与对策建议**，与《沈海高速福鼎段吉坑隧道"12·5"车辆起火事故情况梳理》配套阅读。事实基础与信息口径以梳理篇为准；凡涉及事故原因与责任认定的内容，均为基于公开信息的分析意见，**不构成责任认定**，最终以官方调查组结论为准。
 
 ---
+
+<!--more-->
 
 ## 一、分析框架：从"起火"到"群死"的因果链
 
