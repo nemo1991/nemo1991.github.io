@@ -25,7 +25,7 @@ _plugins/               posts-lastmod-hook.rb：用 git log 自动补 last_modif
 _posts/                 文章（31 篇）
 _tabs/                  about / archives / categories / tags 四个页面
 assets/img/             头像、favicon、文章配图
-assets/file/            文章引用的配置文件（如 oracle19c.yaml）
+assets/file/            文章引用的附件（如 oracle19c.yaml、jikeng-tunnel-2003.pdf）
 assets/gemini/          Gemini Deep Research 生成的 3 个独立 HTML 页面
 tools/run.sh            本地预览
 tools/test.sh           生产构建 + htmlproofer 链接检查
