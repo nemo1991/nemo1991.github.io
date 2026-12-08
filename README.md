@@ -10,7 +10,7 @@
 | 项 | 说明 |
 | --- | --- |
 | 静态站点 | Jekyll |
-| 主题 | [jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) `~> 7.3` |
+| 主题 | [jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) `~> 7.6` |
 | 界面语言 | `zh-CN`（使用 Chirpy 内置的中文语言包，无需自建 locales） |
 | 评论 | utterances，`issue_term: pathname` |
 | 其他 | Google Analytics、PWA 离线缓存、jekyll-archives、jekyll-admin |
