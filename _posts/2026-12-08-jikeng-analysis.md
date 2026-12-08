@@ -5,7 +5,6 @@ categories: [daily]
 tags: [traffic-safety, tunnel-fire, accident, jikeng, analysis]
 toc: true
 author: hanpy
-permalink: /jikeng-analysis/
 ---
 
 > 作者：hanpy
