@@ -25,6 +25,159 @@ author: hanpy
 
 随后，黑鸦乱啼寒林中，玄冥剑法重出江湖，练就此剑法的江湖人不约而同剑指温子寅曾经的仇敌。是以，温子寅死不瞑目，鬼魂附身于剑法之上处处寻仇的流言遍起，各怀鬼胎的江湖之人奋勇而上抢夺玄冥剑法，怎料幕后竟迷雾重重……
 
+## 人物与事件关系图（含剧透）
+
+> 以下两图基于原帖连载至第三十章的内容整理，含结局级剧透；建议读完正文后再展开对照。
+
+<style>
+.xy2-rel {
+  --xy2-font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --xy2-fg: #1f2328; --xy2-muted: #57606a; --xy2-card: #ffffff; --xy2-secondary: #f6f8fa; --xy2-border: #d0d7de;
+  --xy2-blue-bg: #ddf4ff; --xy2-blue-border: #54aeff; --xy2-blue-text: #0550ae; --xy2-blue-sub: #0a3069;
+  --xy2-coral-bg: #ffebe9; --xy2-coral-border: #ff8182; --xy2-coral-text: #a40e26; --xy2-coral-sub: #650000;
+  margin: 16px 0;
+  font-family: var(--xy2-font-sans);
+}
+[data-bs-theme="dark"] .xy2-rel {
+  --xy2-fg: #e6edf3; --xy2-muted: #8b949e; --xy2-card: #161b22; --xy2-secondary: #21262d; --xy2-border: #30363d;
+  --xy2-blue-bg: #0c2d6b; --xy2-blue-border: #388bfd; --xy2-blue-text: #c9e1ff; --xy2-blue-sub: #a5c9ff;
+  --xy2-coral-bg: #701c1c; --xy2-coral-border: #f85149; --xy2-coral-text: #ffdcd7; --xy2-coral-sub: #ffb3ad;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) .xy2-rel {
+    --xy2-fg: #e6edf3; --xy2-muted: #8b949e; --xy2-card: #161b22; --xy2-secondary: #21262d; --xy2-border: #30363d;
+    --xy2-blue-bg: #0c2d6b; --xy2-blue-border: #388bfd; --xy2-blue-text: #c9e1ff; --xy2-blue-sub: #a5c9ff;
+    --xy2-coral-bg: #701c1c; --xy2-coral-border: #f85149; --xy2-coral-text: #ffdcd7; --xy2-coral-sub: #ffb3ad;
+  }
+}
+.xy2-rel .lead { font-size: 13px; color: var(--xy2-muted); line-height: 1.6; margin: 0 0 20px; }
+.xy2-rel .xy2-h2 { font-size: 15px; font-weight: 500; color: var(--xy2-fg); margin: 32px 0 12px; }
+.xy2-rel .diagram { background: var(--xy2-card); border: 1px solid var(--xy2-border); border-radius: 12px; padding: 12px; }
+.xy2-rel svg { width: 100%; height: auto; display: block; }
+.xy2-rel .th { font-size: 14px; font-weight: 500; }
+.xy2-rel .ts { font-size: 12px; font-weight: 400; }
+.xy2-rel .box { fill: var(--xy2-secondary); stroke: var(--xy2-border); stroke-width: .5; }
+.xy2-rel .arr { stroke: var(--xy2-muted); stroke-width: 1.5; fill: none; }
+.xy2-rel .arr-1 { marker-end: url(#xy2-arrow-1); }
+.xy2-rel .arr-2 { marker-end: url(#xy2-arrow-2); }
+.xy2-rel .c-blue rect { fill: var(--xy2-blue-bg); stroke: var(--xy2-blue-border); stroke-width: .5; }
+.xy2-rel .c-coral rect { fill: var(--xy2-coral-bg); stroke: var(--xy2-coral-border); stroke-width: .5; }
+.xy2-rel .c-blue text { fill: var(--xy2-blue-text); }
+.xy2-rel .c-coral text { fill: var(--xy2-coral-text); }
+</style>
+
+<details>
+<summary>展开查看：人物关系图与事件关系图</summary>
+<div class="xy2-rel">
+<p class="lead">蓝色表示武当／主角阵营，红色表示冲突核心与圣火教阵营；虚线为推断或伏笔。人物译名与笔误沿用原整理稿。</p>
+
+<div class="xy2-h2">一、人物关系图</div>
+<div class="diagram">
+<svg viewBox="0 0 680 600" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>《侠义道2》人物关系图</title>
+<desc>以温子寅失踪悬案为核心，展示武当正道、游侠主角团、圣火教三大阵营的主要人物，以及欧阳朋、蔺远、江雪风、伊离等关键人物的关联。</desc>
+<defs>
+<marker id="xy2-arrow-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<g class="c-coral">
+<rect x="230" y="40" width="220" height="56" rx="10"/>
+<text class="th" x="340" y="60" text-anchor="middle" dominant-baseline="central">温子寅 · 前武林盟主</text>
+<text class="ts" x="340" y="80" text-anchor="middle" dominant-baseline="central" fill="var(--xy2-coral-sub)">玄冥剑法重现 · 失踪悬案核心</text>
+</g>
+<line class="arr arr-1" x1="290" y1="96" x2="133" y2="146"/>
+<line class="arr arr-1" x1="340" y1="96" x2="340" y2="146"/>
+<line class="arr arr-1" x1="390" y1="96" x2="547" y2="146"/>
+<g class="c-blue">
+<rect x="40" y="148" width="186" height="230" rx="16"/>
+<text class="th" x="133" y="174" text-anchor="middle" dominant-baseline="central">武当 · 正道</text>
+<text class="ts" x="58" y="204" dominant-baseline="central">太和真人（祖师·退隐）</text>
+<text class="ts" x="58" y="226" dominant-baseline="central">何修（掌门·设局者）</text>
+<text class="ts" x="58" y="248" dominant-baseline="central">蔺远＝阴圣（潜伏二十年）</text>
+<text class="ts" x="58" y="270" dominant-baseline="central">江雪风（叛出·大罗神掌）</text>
+<text class="ts" x="58" y="292" dominant-baseline="central">江行秋（其弟·被掳）</text>
+<text class="ts" x="58" y="314" dominant-baseline="central">申元白（叛徒·盗剑谱）</text>
+<text class="ts" x="58" y="336" dominant-baseline="central">王沛山（幸存弟子·证人）</text>
+</g>
+<g class="c-blue">
+<rect x="247" y="148" width="186" height="230" rx="16"/>
+<text class="th" x="340" y="174" text-anchor="middle" dominant-baseline="central">游侠 · 主角团</text>
+<text class="ts" x="265" y="204" dominant-baseline="central">魏舟（少年·持短刀）</text>
+<text class="ts" x="265" y="226" dominant-baseline="central">曲幼菱（药王谷小医仙）</text>
+<text class="ts" x="265" y="248" dominant-baseline="central">伊仇（华山剑客·殁）</text>
+<text class="ts" x="265" y="270" dominant-baseline="central">伊离（其妹·毒虫克星）</text>
+<text class="ts" x="265" y="292" dominant-baseline="central">行永年（少林·幸存者）</text>
+<text class="ts" x="265" y="314" dominant-baseline="central">詹星成（神秘白衣公子）</text>
+<text class="ts" x="265" y="336" dominant-baseline="central">陈后君（崆峒·被灭口）</text>
+</g>
+<g class="c-coral">
+<rect x="454" y="148" width="186" height="230" rx="16"/>
+<text class="th" x="547" y="174" text-anchor="middle" dominant-baseline="central">圣火教 · 黑幕</text>
+<text class="ts" x="472" y="204" dominant-baseline="central">卫冲寒（教主）</text>
+<text class="ts" x="472" y="226" dominant-baseline="central">欧阳朋（赤鹍刀王·真凶）</text>
+<text class="ts" x="472" y="248" dominant-baseline="central">欧阳珣（其女·刀剑合一）</text>
+<text class="ts" x="472" y="270" dominant-baseline="central">麻谷米娅（圣女·遭栽赃）</text>
+<text class="ts" x="472" y="292" dominant-baseline="central">纳多安（天罗蛛王）</text>
+<text class="ts" x="472" y="314" dominant-baseline="central">裴谦龙（前教主之子·疯癫）</text>
+<text class="ts" x="472" y="336" dominant-baseline="central">修罗鬼（盗剑谱者）</text>
+</g>
+<rect class="box" x="40" y="396" width="600" height="184" rx="12"/>
+<text class="th" x="60" y="420" dominant-baseline="central" fill="var(--xy2-fg)">关键人物关系</text>
+<text class="ts" x="60" y="448" dominant-baseline="central" fill="var(--xy2-fg)">欧阳朋杀温子寅——为父欧阳宇复仇，更欲挑拨正邪、搅乱江湖</text>
+<text class="ts" x="60" y="476" dominant-baseline="central" fill="var(--xy2-fg)">蔺远即阴圣——父蔺阳青遇害，潜伏武当二十年，与何修设局引蛇</text>
+<text class="ts" x="60" y="504" dominant-baseline="central" fill="var(--xy2-fg)">江雪风——江行秋之兄，叛出武当，以大罗神掌救走弟弟</text>
+<text class="ts" x="60" y="532" dominant-baseline="central" fill="var(--xy2-fg)">伊仇、伊离——疑为伊如曼与化名「林启」者所生；纳多安痴恋伊如曼</text>
+<text class="ts" x="60" y="560" dominant-baseline="central" fill="var(--xy2-fg)">欧阳珣盗赤鹍刀法出走——身为欧阳朋之女，仍欲带走父亲</text>
+</svg>
+</div>
+
+<div class="xy2-h2">二、事件关系图</div>
+<div class="diagram">
+<svg viewBox="0 0 680 628" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>《侠义道2》事件关系图</title>
+<desc>按时间顺序呈现从万历二十九年雪夜疑案、天启初年旧案翻涌、玄冥剑法连环杀局，到漠北对质真相揭晓的因果链条，并列出未收束的伏笔。</desc>
+<defs>
+<marker id="xy2-arrow-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<g class="c-blue">
+<rect x="40" y="48" width="600" height="100" rx="12"/>
+<text class="th" x="60" y="72" dominant-baseline="central">一 · 雪夜疑案（万历二十九年）</text>
+<text class="ts" x="60" y="96" dominant-baseline="central">温子寅于襄阳钟记酒舍失踪，玄冥剑法随之成谜</text>
+<text class="ts" x="60" y="120" dominant-baseline="central">蔺阳青同夜遇害；蔺远被下药，误手刃生父后跳崖</text>
+</g>
+<line class="arr arr-2" x1="340" y1="148" x2="340" y2="166"/>
+<g class="c-blue">
+<rect x="40" y="168" width="600" height="100" rx="12"/>
+<text class="th" x="60" y="192" dominant-baseline="central">二 · 旧案翻涌（天启初年）</text>
+<text class="ts" x="60" y="216" dominant-baseline="central">「温子寅死于唐门」传言炸开，武当率正派围剿唐家堡</text>
+<text class="ts" x="60" y="240" dominant-baseline="central">灵山窟中伏惨案；「鬼魂借玄冥剑法复仇」流言四起</text>
+</g>
+<line class="arr arr-2" x1="340" y1="268" x2="340" y2="286"/>
+<g class="c-coral">
+<rect x="40" y="288" width="600" height="100" rx="12"/>
+<text class="th" x="60" y="312" dominant-baseline="central">三 · 剑法流转（连环杀局）</text>
+<text class="ts" x="60" y="336" dominant-baseline="central">假剑谱：铁万山腰带 → 长乐帮严罗 → 崆峒陈后君</text>
+<text class="ts" x="60" y="360" dominant-baseline="central">陈后君扬州使剑遭飞叶灭口，留下「灵山窟」；众人探窟后洞窟被炸</text>
+</g>
+<line class="arr arr-2" x1="340" y1="388" x2="340" y2="406"/>
+<g class="c-coral">
+<rect x="40" y="408" width="600" height="100" rx="12"/>
+<text class="th" x="60" y="432" dominant-baseline="central">四 · 漠北对质（真相揭晓）</text>
+<text class="ts" x="60" y="456" dominant-baseline="central">申元白鬼市售谱后被灭口；裴谦龙练谱疯癫、栽赃麻谷米娅</text>
+<text class="ts" x="60" y="480" dominant-baseline="central">欧阳朋掳江行秋；江雪风救弟，阴圣揭蔺远身份，欧阳朋认罪</text>
+</g>
+<line class="arr arr-2" x1="340" y1="508" x2="340" y2="526"/>
+<rect class="box" x="40" y="528" width="600" height="80" rx="12"/>
+<text class="th" x="60" y="552" dominant-baseline="central" fill="var(--xy2-fg)">仍未收束的伏笔</text>
+<text class="ts" x="60" y="580" dominant-baseline="central" fill="var(--xy2-fg)">蓝翼蝴蝶带走欧阳朋父女 ·「子寅，天子降」传书 · 太幽宫与兴复元室 · 伊离身世 · 剑谱真本</text>
+</svg>
+</div>
+</div>
+</details>
+
 ## 楔子
 
 万历二十九年，天降大雪。
